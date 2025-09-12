@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <link href='https://fonts.googleapis.com/css?family=IM Fell Great Primer SC' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Langar' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Marck Script' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Cedarville Cursive' rel='stylesheet'>
+    <title> Blogs</title>
+</head>
+
+<body>
+
+    <div class="blog">
+        <div class="logo">
+            <h1><i class="fa-solid fa-chalkboard"></i>Logo </h1>
+           <div class="menu"><i class="fa-solid fa-bars"></i></div> 
+        </div>
+
+        <!-- / *****Home *****/ -->
+        <div class="content">
+            <div class="home-section">
+                <div class="home-content">
+                    <h2>Take Your <span>Career</span> to Higher Level</h2>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing </P>
+                </div>
+            </div>
+        </div>
+        <!-- / *****blog Posts *****/ -->
+        <div class="blog-section">
+            <div class="blog-head">
+                <h2>All Posts</h2>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="" title="add yours"> </a>
+                <a><button id="add-blog"><i class="fa-solid fa-plus" onclick="show()"></i></button></a> 
+            </div>
+
+            <div class="blog-content">
+                <div class="blog-page">
+                    <img src="./img/blog.jpg" alt="">
+                    <h4>Lorem eritatis! Nostrum reiciendis illum?</h4>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores dolorum voluptates pariatur
+                    rerum provident adipisci debitis?</p>
+                    <h3>08/12/2025</h3>
+                    <div class="view"><a href="">Read More...</a></div>
+                    <button onclick="remove(event)">Delete</button>
+                   
+                </div>
+                 <div class="blog-page">
+                    <img src="./img/blog-1.jpg" alt="">
+                    <h4>Lorem eritatis! Nostrum reiciendis illum?</h4>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores dolorum voluptates pariatur
+                        rerum provident adipisci debitis?</p>
+                        <h3>08/15/2025</h3>
+                         <div class="view"><a href="">Read More...</a></div>
+                        <button onclick="remove(event)">Delete</button>
+                </div>
+                 <div class="blog-page">
+                    <img src="./img/blog.jpg" alt="">
+                    <h4>Lorem eritatis! Nostrum reiciendis illum?</h4>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores dolorum voluptates pariatur
+                        rerum provident adipisci debitis?</p>
+                        <h3>08/20/2025</h3>
+                         <div class="view"><a href="">Read More...</a></div>
+                        <button onclick="remove(event)">Delete</button>
+                </div>
+               
+
+               <div class="add-box" >
+                <h2>Add Your Blog</h2>
+                <form  >
+                    <input type="file" accept="image/jpg ,image/png, image/jpeg" placeholder="img Link!" id="image" >
+                    <input type="text" placeholder="Add Title" id="blog-title">
+                    
+                    <textarea name=""  placeholder="Describe" id="brief" ></textarea>
+                    
+                    <button id="add">Add</button>
+                    <button id="cancel">Clear</button>
+                   
+                </form>
+
+               </div>
+            </div>
+            
+        
+        </div>
+        
+
+        <div class="footer-section">
+           <div class="footer-head">
+             <h3>Add Logo</h3>
+            <input type="email" placeholder="E-mail Address"> </input><i class="fa-solid fa-envelope"></i>
+           </div>  
+             
+             <div class="footer-menu">
+              <li>Home</li>
+              <li>Search</li>
+              <li>Blogs</li>
+              <li>Contact</li>
+             </div>
+             <div class="footer-icons">
+              <li><i class="fa-brands fa-square-facebook"></i></li>
+              <li><i class="fa-brands fa-square-x-twitter"></i></li>
+              <li><i class="fa-brands fa-square-instagram"></i></li>
+              <li><i class="fa-brands fa-square-linkedin"></i></li>
+             </div>
+             <div class="creater"><i class="fa-solid fa-copyright"></i>Surender 2025</div>
+        </div>
+        
+
+    </div>
+
+
+
+
+    <script src="blog.js"></script>
+</body>
+
+</html>
